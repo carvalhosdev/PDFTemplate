@@ -1,0 +1,32 @@
+{
+    "name": "bion/pdf-template",
+    "description": "Gerador de PDF pelo HTML",
+    "type": "library",
+    "license": "MIT",
+    "version": "1.0.0",
+    "authors": [
+        {
+            "name": "Carlos Carvalho",
+            "email": "carvalho.ti.adm@gmail.com"
+        }
+    ],
+    "require": {
+        "php": ">=7.4",
+        "mpdf/mpdf": "8.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "Bion\\PDFTemplate\\": "src/"
+        },
+         "files": [
+            "src/Utils/Helpers.php"
+        ]
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Bion\\PDFTemplate\\Tests\\": "tests/"
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}

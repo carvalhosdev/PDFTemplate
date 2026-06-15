@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>NFS-e</title>
+
+</head>
+<body>
+
+    <table class="tableless_all">
+        <tr class="border_top_right_left">
+           <td class="clear_space" style="text-align: center;padding: 2px 0 2px 0;">
+                <table class="tableless_all">
+                    <tr class="content_space">
+                        <td class="title2">IMPOSTO E CONTRIBUIÇÃO SOBRE BENS E SERVIÇOS (IBS E CBS)</td>
+                    </tr>
+                    <tr class="content_space">
+                        <td class="font3">Identificador:  </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+    </table> 
+    <table class="tableless_all">
+        <tr class="border_top_right_left">
+            <td class="clear_space" style="text-align: center;border-right: 1px solid #000;width: 33.3%;">
+                <table class="tableless_all">
+                    <tr class="content_space">
+                        <td>CPF/CNPJ/NIF do Fornecedor</td>
+                    </tr>
+                    <tr>
+                        <td class="bold">{{cpfcnpjPrestador}}</td>
+                    </tr>
+                </table>
+            </td>
+            <td class="clear_space" style="text-align: center;border-right: 1px solid #000;width: 33.3%">
+                 <table class="tableless_all">
+                    <tr class="content_space">
+                        <td>Número da Nota</td>
+                    </tr>
+                    <tr>
+                        <td class="bold">{{chaveNFe_numeroNFe}}</td>
+                    </tr>
+                </table>
+            </td>
+            <td class="clear_space" style="text-align: center;width: 33.3%">
+                 <table class="tableless_all">
+                    <tr class="content_space">
+                        <td>Código de Verificação</td>
+                    </tr>
+                    <tr>
+                        <td class="bold">{{chaveNFe_codigoVerificacao}}</td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+    </table>
+    <table class="tableless_all">
+        <tr class="border_top_right_left">
+            <td class="title4" style="text-align: center;padding: 2px 0 2px 0;">
+                DESTINATÁRIO
+            </td>
+        </tr>
+    </table>
+    <table class="tableless_all" style="font-size: 9px;">
+        <tr class="border_left_right">
+            <td class="clear_space" style="padding-left: 5px;">CPF/CNPJ: <span class="bold">NÃO INFORMADO</span></td>
+            <td class="clear_space" colspan="2">NIF: <span class="bold">---</span></td>
+        </tr>
+        <tr class="border_left_right">
+            <td class="clear_space" colspan="3" class="clear_space" style="padding-left: 5px;">Nome/Razão Social: <span class="bold">---</span></td>
+        </tr>
+        <tr class="border_left_right">
+            <td class="clear_space" style="padding-left: 5px;">Endereço: <span class="bold">---</span></td>
+            <td class="clear_space" >Nº: <span class="bold">---</span></td>
+            <td class="clear_space">Compl: <span class="bold">---</span></td>
+        </tr>
+        <tr class="border_left_right">
+            <td class="clear_space" style="padding-left: 5px;">Bairro: <span class="bold">---</span></td>
+            <td class="clear_space" colspan="2">E-mail: <span class="bold">---</span></td>
+        </tr>
+        <tr class="border_left_right">
+            <td colspan="3" class="title5" style="text-align: center;">INFORMAÇÕES DE ENDEREÇO NACIONAL</td>
+        </tr>
+        <tr class="border_left_right">
+            <td class="clear_space" colspan="2" style="padding-left: 5px;">Município: <span class="bold">---</span></td>
+            <td>CEP: <span class="bold">---</span></td>
+        </tr>
+        <tr class="border_left_right">
+            <td colspan="3" class="title5" style="text-align: center;">INFORMAÇÕES DE ENDEREÇO NO EXTERIOR</td>
+        </tr>
+        <tr class="border_left_right">
+            <td class="clear_space" style="padding-left: 5px;">País: <span class="bold">---</span></td>
+            <td class="clear_space" colspan="2">Cidade: <span class="bold">---</span></td>
+        </tr>
+        <tr class="border_left_right">
+            <td class="clear_space" colspan="2" style="padding-left: 5px;">Estado/Província/Região: <span class="bold">---</span></td>
+            <td class="clear_space">CEP: <span class="bold">---</span></td>
+        </tr>
+    </table>
+    <table class="tableless_all">
+        <tr class="border_top_right_left">
+            <td class="title4" style="text-align: center;padding: 2px 0 2px 0;">
+                ADQUIRENTE
+            </td>
+        </tr>
+    </table>
+    <table class="tableless_all" style="font-size: 9px;">
+        <tr class="border_left_right">
+            <td class="clear_space" style="padding-left: 5px;">CPF/CNPJ: <span class="bold">{{retornoComplementarIBSCBS_adquirente_cnpj}}</span></td>
+            <td class="clear_space" colspan="2">NIF: <span class="bold">---</span></td>
+        </tr>
+        <tr class="border_left_right">
+            <td class="clear_space" colspan="3" class="clear_space" style="padding-left: 5px;">Nome/Razão Social: <span class="bold">{{retornoComplementarIBSCBS_adquirente_xNome}}</span></td>
+        </tr>
+        <tr class="border_left_right">
+            <td class="clear_space" style="padding-left: 5px;">Endereço: <span class="bold">{{retornoComplementarIBSCBS_adquirente_endereco}}</span></td>
+            <td class="clear_space" >Nº: <span class="bold">{{retornoComplementarIBSCBS_adquirente_numeroEndereco}}</span></td>
+            <td class="clear_space">Compl: <span class="bold">{{retornoComplementarIBSCBS_adquirente_complementoEndereco}}</span></td>
+        </tr>
+        <tr class="border_left_right">
+            <td class="clear_space" style="padding-left: 5px;">Bairro: <span class="bold">{{enderecoTomador_bairro}}</span></td>
+            <td class="clear_space" colspan="2">E-mail: <span class="bold">{{retornoComplementarIBSCBS_adquirente_email}}</span></td>
+        </tr>
+        <tr class="border_left_right">
+            <td colspan="3" class="title5" style="text-align: center;">INFORMAÇÕES DE ENDEREÇO NACIONAL</td>
+        </tr>
+        <tr class="border_left_right">
+            <td class="clear_space" colspan="2" style="padding-left: 5px;">Município: <span class="bold">{{retornoComplementarIBSCBS_adquirente_municipio}}</span></td>
+            <td>CEP: <span class="bold">{{retornoComplementarIBSCBS_adquirente_cep}}</span></td>
+        </tr>
+        <tr class="border_left_right">
+            <td colspan="3" class="title5" style="text-align: center;">INFORMAÇÕES DE ENDEREÇO NO EXTERIOR</td>
+        </tr>
+        <tr class="border_left_right">
+            <td class="clear_space" style="padding-left: 5px;">País: <span class="bold">---</span></td>
+            <td class="clear_space" colspan="2">Cidade: <span class="bold">---</span></td>
+        </tr>
+        <tr class="border_left_right">
+            <td class="clear_space" colspan="2" style="padding-left: 5px;">Estado/Província/Região: <span class="bold">---</span></td>
+            <td class="clear_space">CEP: <span class="bold">---</span></td>
+        </tr>
+    </table>
+     <table class="tableless_all">
+        <tr class="border_top_right_left">
+            <td class="title4" style="text-align: center;padding: 2px 0 2px 0;">
+                SERVIÇO PRESTADO
+            </td>
+        </tr>
+    </table>
+    <table class="tableless_all" style="font-size: 9px;">
+        <tr class="border_left_right">
+            <td class="clear_space" style="padding-left: 5px;">Localidade de incidência: <span class="bold">{{ibscbs_incidencia}}</span></td>
+            <td class="clear_space">Código indicador da operação: <span class="bold">{{ibscbs_cIndOp}}</span></td>
+        </tr>
+        <tr class="border_left_right">
+            <td class="clear_space" style="padding-left: 5px;">Tipo de operação: <span class="bold">{{ibscbs_tpOper}}</span></td>
+            <td class="clear_space">Operação de uso: <span class="bold">{{ibscbs_opUso}}</span></td>
+        </tr>
+    </table>
+    <table class="tableless_all">
+        <tr class="border_top_right_left">
+            <td class="title4" style="text-align: center;padding: 2px 0 2px 0;">
+               CLASSIFICAÇÃO TRIBUTÁRIA
+            </td>
+        </tr>
+    </table>
+    <table class="tableless" style="font-size: 9px;">
+        <tr class="border_left_right">
+            <td style="padding: 0 5px 0 5px">Situação tributária: <span class="bold">{{ibscbs_valores_situacaotributaria}}</span></td>
+        </tr>
+        <tr class="border_left_right">
+            <td style="padding: 0 5px 0 5px">Classificação tributária: <span class="bold">{{ibscbs_valores_classificaotributaria}}</span></td>
+        </tr>
+    </table>
+    <table class="tableless_all">
+        <tr class="border_top_right_left">
+            <td class="title4" style="text-align: center;padding: 2px 0 2px 0;">
+               OUTRAS CLASSIFICAÇÕES
+            </td>
+        </tr>
+    </table>
+    <table class="tableless" style="font-size: 9px;">
+        <tr class="border_left_right">
+            <td style="padding: 0 5px 0 5px">NBS: <span class="bold">{{nbs}}</span></td>
+        </tr>
+        <tr class="border_left_right">
+            <td style="padding: 0 5px 0 5px">NCM: <span class="bold">{{ncm}}</span></td>
+        </tr>
+        <tr class="border_left_right">
+            <td class="clear_space">
+                <table class="tableless_all">
+                    <tr class="border_top_bottom">
+                        <td class="clear_space" colspan="4" style="border-right: 1px solid #000;min-width: 12.5%;">
+                            <table class="cbs_table">
+                                <tr class="content_space">
+                                    <td>Valor dos serviços antes dos tributos (R$)</td>
+                                </tr>
+                                <tr class="content_space">
+                                    <td class="bold">{{impostos_valorantestributos}}</td>
+                                </tr>
+                            </table>
+                        </td>
+                        <td class="clear_space" colspan="2" style="border-right: 1px solid #000;min-width: 12.5%;">
+                             <table class="cbs_table">
+                                <tr class="content_space">
+                                    <td>Valor da multa (R$)</td>
+                                </tr>
+                                <tr class="content_space">
+                                    <td class="bold">{{impostos_valormulta}}</td>
+                                </tr>
+                            </table>
+                        </td>
+                        <td class="clear_space" colspan="2">
+                            <table class="cbs_table">
+                                <tr class="content_space">
+                                    <td>Valor do juros (R$)</td>
+                                </tr>
+                                <tr class="content_space">
+                                    <td class="bold">{{impostos_valorjuros}}</td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="clear_space" style="border-right: 1px solid #000;width: 12%;" rowspan="2">
+                            <table class="cbs_table">
+                                <tr class="content_space">
+                                    <td>Valor das Deduções de IBS e CBS (R$)</td>
+                                </tr>
+                                <tr class="content_space">
+                                    <td class="cbs_table_value" style="height: 70px;">{{impostos_valordeducao}}</td>
+                                </tr>
+                            </table>
+                        </td>
+                        <td class="clear_space" style="border-right: 1px solid #000;width: 12%;" rowspan="2">
+                             <table class="cbs_table">
+                                <tr class="content_space">
+                                    <td>Base de Cálculo do IBS e CBS (R$)</td>
+                                </tr>
+                                <tr class="content_space">
+                                    <td class="cbs_table_value" style="height: 70px;">{{retornoComplementarIBSCBS_impostos_valorbcalculo}}</td>
+                                </tr>
+                            </table>
+                        </td>
+                        <td class="clear_space" style="border-right: 1px solid #000;min-width: 12%;">
+                            <table class="cbs_table">
+                                <tr class="content_space">
+                                    <td>Alíquota Estadual do IBS (%)</td>
+                                </tr>
+                                <tr class="content_space">
+                                    <td class="cbs_table_value" style="border-bottom: 1px solid #000;height: 20px;">{{retornoComplementarIBSCBS_impostos_aliquotaestadualibs}}</td>
+                                </tr>
+                            </table>
+                        </td>
+                        <td class="clear_space" style="border-right: 1px solid #000;width: 12%;">
+                             <table class="cbs_table">
+                                <tr class="content_space">
+                                    <td>Alíquota Municipal do IBS (%)</td>
+                                </tr>
+                                <tr class="content_space">
+                                    <td class="cbs_table_value" style="border-bottom: 1px solid #000;height: 20px;">{{retornoComplementarIBSCBS_impostos_aliquotamunicipalibs}}</td>
+                                </tr>
+                            </table>
+                        </td>
+                        <td class="clear_space" style="border-right: 1px solid #000;width: 12%;">
+                             <table class="cbs_table">
+                                <tr class="content_space">
+                                    <td>Redução de Alíquota do IBS (%)</td>
+                                </tr>
+                                <tr class="content_space">
+                                    <td class="cbs_table_value" style="border-bottom: 1px solid #000;height: 20px;">{{retornoComplementarIBSCBS_impostos_valorpercredestadualibs}}</td>
+                                </tr>
+                            </table>
+                        </td>
+                        <td class="clear_space" style="border-right: 1px solid #000;width: 12%;">
+                            <table class="cbs_table">
+                                <tr class="content_space">
+                                    <td>Alíquota Efetiva do  <br> IBS (%)</td>
+                                </tr>
+                                <tr class="content_space">
+                                   <td class="cbs_table_value" style="border-bottom: 1px solid #000;height: 20px;">{{retornoComplementarIBSCBS_impostos_valorpercefetivoestadualibs}}</td>
+                                </tr>
+                            </table>
+                        </td>
+                        <td class="clear_space" style="border-right: 1px solid #000;width: 12%;">
+                            <table class="cbs_table">
+                                <tr class="content_space">
+                                    <td>Valor Diferido do  <br>IBS (R$)</td>
+                                </tr>
+                                <tr class="content_space">
+                                    <td class="cbs_table_value" style="border-bottom: 1px solid #000;height: 20px;">{{retornoComplementarIBSCBS_impostos_valordiferimentoibs}}</td>
+                                </tr>
+                            </table>
+                        </td>
+                        <td class="clear_space" style="width: 12%;">
+                            <table class="cbs_table">
+                                <tr class="content_space">
+                                    <td>Valor do IBS (R$)</td>
+                                </tr>
+                                <tr class="content_space">
+                                    <td class="cbs_table_value" style="border-bottom: 1px solid #000;height: 31px;"><br>{{retornoComplementarIBSCBS_impostos_valoribs}}</td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="clear_space" colspan="2" style="border-right: 1px solid #000;width: 24%;">
+                            <table class="cbs_table">
+                                <tr class="content_space">
+                                    <td>Alíquota da CBS (%)</td>
+                                </tr>
+                                <tr class="content_space">
+                                    <td class="cbs_table_value" style="height: 30px;">{{retornoComplementarIBSCBS_impostos_aliquotacbs}}</td>
+                                </tr>
+                            </table>
+                        </td>
+                        <td class="clear_space" style="border-right: 1px solid #000;width: 12%;">
+                             <table class="cbs_table">
+                                <tr class="content_space">
+                                    <td>Redução de Alíquota da CBS (%)</td>
+                                </tr>
+                                <tr class="content_space">
+                                    <td class="cbs_table_value" style="height: 20px;">{{retornoComplementarIBSCBS_impostos_valorpercredcbs}}</td>
+                                </tr>
+                            </table>
+                        </td>
+                        <td class="clear_space" style="border-right: 1px solid #000;width: 12%;">
+                             <table class="cbs_table">
+                                <tr class="content_space">
+                                    <td>Alíquota Efetiva da CBS (%)</td>
+                                </tr>
+                                <tr class="content_space">
+                                    <td class="cbs_table_value" style="height: 20px;">{{retornoComplementarIBSCBS_impostos_valorpercefetivocbs}}</td>
+                                </tr>
+                            </table>
+                        </td>
+                        <td class="clear_space" style="border-right: 1px solid #000;width: 12%;">
+                             <table class="cbs_table">
+                                <tr class="content_space">
+                                    <td>Valor Diferido da CBS (R$)</td>
+                                </tr>
+                                <tr class="content_space">
+                                    <td class="cbs_table_value" style="height: 20px;">{{retornoComplementarIBSCBS_impostos_valordiferimentocbs}}</td>
+                                </tr>
+                            </table>
+                        </td>
+                        <td class="clear_space" style="width: 12%;">
+                            <table class="cbs_table">
+                                <tr class="content_space">
+                                    <td>Valor da CBS (R$)</td>
+                                </tr>
+                                <tr class="content_space">
+                                    <td class="cbs_table_value" style="height: 30px;">{{retornoComplementarIBSCBS_impostos_valorcbs}}</td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+    </table>
+    <table class="tableless_all">
+        <tr class="border_top_right_left">
+            <td class="title4" style="text-align: center;padding: 2px 0 2px 0;">
+               VALOR TOTAL COBRADO = R$ {{valorServicos}}
+            </td>
+        </tr>
+    </table>
+    <table class="tableless_all">
+        <tr class="border_all">
+            <td class="title4" style="text-align: center;padding: 2px 0 2px 0;height: 450px;">
+              INFORMAÇÕES ADICIONAIS
+            </td>
+        </tr>
+    </table>
+</body>
+
+</html>

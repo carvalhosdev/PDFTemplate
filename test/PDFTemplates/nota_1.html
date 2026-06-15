@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>NFS-e</title>
+
+</head>
+<body>
+
+<!-- TOPO -->
+<table class="tableless_all">
+    <tr class="border_top_right_left">
+        <td style="width: 15.5%">
+            <img src="img/prefeitura.jpg" class="logo"><br>
+        </td>
+        <td class="clear_space" style="width: 64%">
+            <table class="tableless_all" style="text-align: center;">
+                <tr class="content_space">
+                    <td class="title1">PREFEITURA DO MUNICÍPIO DE SÃO PAULO</td>
+                </tr>
+                <tr class="content_space">
+                    <td class="title2">SECRETARIA MUNICIPAL DA FAZENDA</td>
+                </tr>
+                <tr class="content_space">
+                    <td class="title3" style="padding-top:11px;">NOTA FISCAL ELETRÔNICA DE SERVIÇOS - NFS-e 
+                        
+                    </td>
+                </tr>
+                <tr class="content_space">
+                    <td class="font3">RPS Nº {{chaveRPS_NumeroRPS}} Série {{chaveRPS_SerieRPS}}, emitido em {{dataEmissaoNFe_emitido}}</td>
+                </tr>
+            </table>
+        </td>
+        <td class="clear_space">
+            <table class="tableless_all">
+                <tr class="border_bottom_left">
+                    <td class="clear_space">
+                        <table class="tableless_all">
+                            <tr class="content_space"><td>Número da Nota</td></tr>
+                            <tr class="content_space"><td class="bold" style="text-align: center;">{{chaveNFe_numeroNFe}}</td></tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr class="border_bottom_left">
+                    <td class="clear_space">
+                         <table class="tableless_all">
+                            <tr class="content_space"><td>Data e Hora de Emissão</td></tr>
+                            <tr class="content_space"><td class="bold" style="text-align: center;">{{dataEmissaoNFe_data}}</td></tr>
+                        </table>
+                    </td>
+                </tr>
+                 <tr class="bl">
+                    <td class="clear_space">
+                         <table class="tableless_all">
+                            <tr class="content_space"><td>Código de Verificação</td></tr>
+                            <tr class="content_space"><td class="bold" style="text-align: center;">{{chaveNFe_codigoVerificacao}}</td></tr>
+                        </table>
+                    </td>
+                </tr>
+            </table>
+        </td>
+    </tr>
+</table> 
+
+
+<table class="tableless_all">
+    <tr class="border_top_right_left">
+        <td class="font4" style="text-align: center;padding: 10px;">
+            Identificador Nacional:
+            {{chaveNFe_chaveNotaNacional}}
+        </td>
+    </tr>
+</table>
+
+<table class="tableless_all">
+    <tr class="border_top_right_left">
+        <td class="title2" style="text-align: center;padding: 2px 0 2px 0;">
+             PRESTADOR DE SERVIÇOS
+        </td>
+    </tr>
+</table>
+
+<table class="tableless_all">
+   <tr class="border_left_right">
+        <td class="clear_space">
+            <table class="tableless_all" style="width: 90%;margin-left: 10%;">
+                <tr class="content_space">
+                    <td>CPF/CNPJ: <span class="bold">{{cpfcnpjPrestador}}</td>
+                    <td>Inscrição Municipal <span class="bold">{{chaveNFe_inscricaoPrestador}}</span></td>
+                </tr>
+                <tr class="content_space">
+                    <td colspan="2">Nome/Razão Social: <span class="bold">{{razaoSocialPrestador}}</span></td>
+                </tr>
+                <tr class="content_space">
+                    <td colspan="2">Endereço: <span class="bold">
+                        {{enderecoPrestador_endereco}}</span></td>
+                </tr>
+                <tr class="content_space">
+                    <td>Município: <span class="bold">{{enderecoPrestador_cidade}}</span></td>
+                    <td>UF <span class="bold">{{enderecoPrestador_uf}}</span></td>
+                </tr>
+                <tr class="content_space">
+                    <td colspan="2" class="space"></td>
+                </tr>
+            </table>
+        </td>
+   </tr>
+</table>
+
+<table class="tableless_all">
+    <tr class="border_top_right_left">
+        <td class="title2" style="text-align: center;padding: 2px 0 2px 0;">
+             TOMADOR DE SERVIÇOS
+        </td>
+    </tr>
+</table>
+
+<table class="tableless_all">
+    <tr class="border_left_right">
+        <td colspan="3" class="clear_space_top_bottom">Nome/Razão Social: <span class="bold">{{razaoSocialTomador}}</span></td>
+    </tr>    
+    <tr class="border_left_right">
+        <td colspan="2" class="clear_space_top_bottom">CPF/CNPJ: <span class="bold">{{cpfcnpjTomador}}</span></td>
+        <td class="clear_space_top_bottom">Inscrição Municipal: <span class="bold">{{inscricaoMunicipalTomador}}</span></td>
+    </tr>    
+    <tr class="border_left_right">
+        <td colspan="3" class="clear_space_top_bottom">Endereço: <span class="bold">{{enderecoTomadorCompact_endereco}}</span></td>
+    </tr>    
+    <tr class="border_left_right">
+        <td class="clear_space_top_bottom">Município: <span class="bold">{{enderecoTomadorCompact_cidade}}</span></td>
+        <td class="clear_space_top_bottom">UF: <span class="bold">{{enderecoTomadorCompact_uf}}</span></td>
+        <td class="clearclear_space_top_bottom_space">E-mail: <span class="bold">{{emailTomador}}</span></td>
+    </tr>    
+</table>
+
+
+<table class="tableless_all">
+    <tr class="border_top_right_left">
+        <td class="title2" style="text-align: center;padding: 2px 0 2px 0;">
+             INTERMEDIÁRIO DE SERVIÇOS
+        </td>
+    </tr>
+</table>
+<table class="tableless_all">
+    <tr class="border_left_right">
+        <td>
+            CPF/CNPJ: <span class="bold">----</span>
+        </td>
+        <td>
+            Nome/Razão Social: <span class="bold">----</span>
+        </td>
+    </tr>
+</table>
+
+<table class="tableless_all">
+    <tr class="border_top_right_left">
+        <td class="title2" style="text-align: center;padding: 2px 0 2px 0;">
+             DISCRIMINAÇÃO DE SERVIÇOS
+        </td>
+    </tr>
+</table>
+
+<table class="tableless_all">
+    <tr class="border_left_right">
+        <td style="height: 350px;max-height: 350px">{{discriminacao}}</td>
+    </tr>
+</table>
+
+<table class="tableless_all">
+    <tr class="border_top_right_left">
+        <td class="title3" style="text-align: center;">
+             VALOR TOTAL DO SERVIÇO = R$ {{valorServicos}}
+        </td>
+    </tr>
+</table>
+
+<table class="tableless_all" style="font-size: 9px;">
+    <tr class="border_top_right_left">
+        <td colspan="2" style="width: 33.3%;" class="clear_space">
+            <table class="tableless_all">
+                <tr><td class="center" style="padding: 2px 0 2px 0;border-right: 1px solid #000;">Contribuição Previdenciária - Retida (R$)</td></tr>
+                <tr><td class="bold" style="text-align: right;padding: 0 5px 0 0;border-right: 1px solid #000;">0,00</td></tr>
+            </table>
+        </td>
+        <td style="width: 16.6%;" class="clear_space">
+            <table class="tableless_all">
+                <tr><td class="center" style="padding: 2px 0 2px 0;border-right: 1px solid #000;">IRRF (R$)</td></tr>
+                <tr><td class="bold" style="text-align: right;padding: 0 5px 0 0;border-right: 1px solid #000;">{{valorIR}}</td></tr>
+            </table>
+        </td>
+        <td style="width: 16.6%;" class="clear_space">
+            <table class="tableless_all">
+                <tr><td class="center" style="padding: 2px 0 2px 0;border-right: 1px solid #000;">COFINS (R$)</td></tr>
+                <tr><td class="bold" style="text-align: right;padding: 0 5px 0 0;border-right: 1px solid #000;">{{valorCOFINS}}</td></tr>
+            </table>
+        </td>
+        <td style="width: 16.6%;" class="clear_space">
+            <table class="tableless_all">
+                <tr><td class="center" style="padding: 2px 0 2px 0;border-right: 1px solid #000;">PIS/PASEP (R$)</td></tr>
+                <tr><td class="bold" style="text-align: right;padding: 0 5px 0 0;border-right: 1px solid #000;">{{valorPIS}}</td></tr>
+            </table>
+        </td>
+        <td style="width: 16.6%;" class="clear_space">
+            <table class="tableless_all">
+                <tr><td class="center" style="padding: 2px 0 2px 0;">IPI (R$)</td></tr>
+                <tr><td class="bold" style="text-align: right;padding: 0 5px 0 0;">0,00</td></tr>
+            </table>
+        </td>
+    </tr>
+    <tr class="border_top_right_left">
+        <td colspan="3" style="width: 50%;" class="clear_space">
+            <table class="tableless_all">
+                <tr><td class="center" style="padding: 2px 0 2px 0;border-right: 1px solid #000;">Contribuições Sociais - Retidas (R$)</td></tr>
+                <tr><td class="bold" style="text-align: right;padding: 0 5px 0 0;border-right: 1px solid #000;">{{valorCSLL}}</td></tr>
+            </table>
+        </td>
+        <td colspan="3" style="width: 50%;" class="clear_space">
+            <table class="tableless_all">
+                <tr><td class="center" style="padding: 2px 0 2px 0;">Descrição Contribuições Sociais - Retidas</td></tr>
+                <tr><td class="bold" style="text-align: right;padding: 0 5px 0 0;">{{retencaoPisCofins}}</td></tr>
+            </table>
+        </td>
+      
+    </tr>
+    <tr class="border_top_right_left">
+        <td colspan="6">
+            Código do Serviço<br>
+            <span class="bold" style="clear: both;">{{codigoServico}} - Medicina e biomedicina</span>
+            
+        </td>
+    </tr>
+    <tr class="border_top_right_left">
+        <td colspan="6" class="clear_space">
+           <table class="tableless_all" style="font-size: 9px;">
+             <tr>
+                <td style="width: 20%;border-right: 1px solid #000;" class="clear_space">
+                        <table class="tableless_all">
+                            <tr><td class="center" style="padding: 2px 0 2px 0;">Valor Total das Deduções (R$)</td></tr>
+                            <tr><td class="bold" style="text-align: right;padding: 0 5px 0 0;">{{valorDeducoes}}</td></tr>
+                        </table>
+                </td>
+                <td style="width: 20%;border-right: 1px solid #000;" class="clear_space">
+                        <table class="tableless_all">
+                            <tr><td class="center" style="padding: 2px 0 2px 0;">Base de Cálculo (R$)</td></tr>
+                            <tr><td class="bold" style="text-align: right;padding: 0 5px 0 0;">{{valorServicos}}</td></tr>
+                        </table>
+                </td>
+
+                 <td style="width: 20%;border-right: 1px solid #000;" class="clear_space">
+                        <table class="tableless_all">
+                            <tr><td class="center" style="padding: 2px 0 2px 0;">Alíquota (%)</td></tr>
+                            <tr><td class="bold" style="text-align: right;padding: 0 5px 0 0;">{{aliquotaServicos}}</td></tr>
+                        </table>
+                </td>
+                 <td style="width: 20%;border-right: 1px solid #000;" class="clear_space">
+                        <table class="tableless_all">
+                            <tr><td class="center" style="padding: 2px 0 2px 0;">Valor do ISS (R$)</td></tr>
+                            <tr><td class="bold" style="text-align: right;padding: 0 5px 0 0;">{{valorISS}}</td></tr>
+                        </table>
+                </td>
+                 <td style="width: 20%;" class="clear_space">
+                        <table class="tableless_all">
+                            <tr><td class="center" style="padding: 2px 0 2px 0;">Crédito Programa da NFP (R$)</td></tr>
+                            <tr><td class="bold" style="text-align: right;padding: 0 5px 0 0;">{{valorCredito}}</td></tr>
+                        </table>
+                </td>
+               
+            </tr>
+           </table>
+        </td>
+    </tr>
+    <tr class="border_top_right_left">
+        <td colspan="6" class="clear_space">
+            <table class="tableless_all" style="font-size: 9px;text-align: center;">
+                <tr>
+                    <td style="width: 33.3%;border-right: 1px solid #000;" class="clear_space">
+                        <table class="tableless_all">
+                            <tr><td style="padding: 2px 0 2px 0;">Município de Prestação do Serviço</td></tr>
+                            <tr><td class="bold" style="padding: 0 5px 0 0;">{{municipioPrestacao}}</td></tr>
+                        </table>
+                    </td>
+                    <td style="width: 33.3%;border-right: 1px solid #000;" class="clear_space">
+                        <table class="tableless_all">
+                            <tr><td style="padding: 2px 0 2px 0;">Número Inscrição da Obra</td></tr>
+                            <tr><td class="bold" style="padding: 0 5px 0 0;">{{matriculaObra}}</td></tr>
+                        </table>
+                    </td>
+                    <td style="width: 33.3%" class="clear_space">
+                        <table class="tableless_all">
+                            <tr><td style="padding: 2px 0 2px 0;">Valor Aproximado dos Tributos / Fonte</td></tr>
+                            <tr><td class="bold" style="padding: 0 5px 0 0;">{{fonteCargaTributaria}}</td></tr>
+                        </table>
+                    </td>
+                   
+                </tr>
+            </table>
+        </td>
+    </tr>
+    </table>
+    <table class="tableless_all">
+            <tr class="border_top_right_left">
+                <td class="title3" style="text-align: center;">
+                    OUTRAS INFORMAÇÕES
+                </td>
+            </tr>
+    </table>
+
+    <table class="tableless_all">
+        <tr class="border_left_bottom_right">
+            <td style="height: 150px;">
+                (1) Esta NFS-e foi emitida com respaldo na Lei nº 14.097/2005; (2) Esta NFS-e substitui o RPS Nº 166028 Série A, emitido em 25/05/2026; (3) Data de
+    vencimento do ISS desta NFS-e: 10/06/2026; (4) Informações preenchidas nos campos de PIS e COFINS são referentes aos valores totais sobre a
+    operação.;
+            </td>
+        </tr>
+    </table>
+    <pagebreak></pagebreak>
+</body>
+</html>
